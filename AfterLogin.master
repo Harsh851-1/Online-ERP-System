@@ -1,0 +1,114 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AfterLogin.master.cs" Inherits="AfterLogin" %>
+
+<!DOCTYPE html>
+<html>
+<head id="Head1" runat="server">
+    <title> ERP System</title>
+    <link href="admin.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body>
+<form id="form1" runat="server">
+
+    <!-- ===== TOP NAVBAR ===== -->
+    <div class="topbar">
+        <%--<div class="logo">ERP SYSTEM</div>--%>
+
+        <ul class="topmenu">
+            <li><a href="adminhome.aspx">Home</a></li>
+            <li><a href="profile.aspx">Profile</a></li>
+           <%-- <li><a href="reg.aspx">Registration</a></li>--%>
+            <li><a href="change_password.aspx">Change Password</a></li>
+            <%--<li><a href="login.aspx" onclick="return confirm('Are you sure want to logout?')">Logout</a></li>--%>
+        </ul>
+
+        <asp:Label ID="lblwelcome" runat="server" CssClass="welcome-text"></asp:Label>
+    </div>
+
+    <!-- ===== MAIN LAYOUT ===== -->
+    <div class="main-container">
+
+        <!-- ===== SIDEBAR ===== -->
+        <div class="sidebar">
+
+            <asp:Panel ID="pnladmin" runat="server" Visible="false">
+    <h3>Departments</h3>
+    <a href="hrhome.aspx">Human Resource</a>
+    <a href="achome.aspx">Account</a>
+    <a href="puhome.aspx">Purchase</a>
+    <a href="sthome.aspx">Store</a>
+    <a href="sahome.aspx">Sales</a>
+    <a href="reg.aspx">Registration</a>
+    <a href="reocrds.aspx">Records</a>
+    <a href="login.aspx" onclick="return confirm('Are you sure want to logout?')">Logout</a>
+</asp:Panel>
+
+            <asp:Panel ID="pnlhr" runat="server" Visible="false">
+                <h3>Human Resource</h3>
+                <a href="emp_atte.aspx">Employee Attendance</a>
+                <a href="emp_leave.aspx">Employee Leave</a>
+                <a href="emp_record.aspx">Employee Record</a>
+                <a href="emp_pslip.aspx">Employee Payslip</a>
+                <a href="leave.aspx">Leave Application</a>
+                <a href="login.aspx" onclick="return confirm('Are you sure want to logout?')">Logout</a>
+            </asp:Panel>
+
+            <asp:Panel ID="pnlac" runat="server" Visible="false">
+                <h3>Account</h3>
+                <a href="receipt_entry.aspx">Customer Payment</a>
+                <a href="payment_entry.aspx">Vendor Payment</a>
+                <a href="salary_entry.aspx">Employee Salary</a>
+                <a href="leave.aspx">Leave Application</a>
+                <a href="login.aspx" onclick="return confirm('Are you sure want to logout?')">Logout</a>
+            </asp:Panel>
+
+            <asp:Panel ID="pnlstr" runat="server" Visible="false">
+                <h3>Store</h3>
+                <a href="inward.aspx">Inward Material</a>
+                <a href="outward.aspx">Outward Material</a>
+                <a href="stock.aspx">Stock in hand</a>
+                <a href="scrape_entry.aspx">Waste/Return Material</a>
+                <a href="leave.aspx">Leave Application</a>
+                <a href="login.aspx" onclick="return confirm('Are you sure want to logout?')">Logout</a>
+            </asp:Panel>
+
+            <asp:Panel ID="pnlsa" runat="server" Visible="false">
+                <h3>Sales</h3>
+                <a href="sales_entry.aspx">Entry</a>
+                <a href="sales_order.aspx">Order</a>
+                <a href="sal_inv.aspx">Invoice</a>
+                <a href="comment.aspx">Comments</a>
+                <a href="outward.aspx">Records</a>
+                <a href="leave.aspx">Leave Application</a>
+                <a href="login.aspx" onclick="return confirm('Are you sure want to logout?')">Logout</a>
+            </asp:Panel>
+
+            <asp:Panel ID="pnlpu" runat="server" Visible="false">
+                <h3>Purchase</h3>
+                <a href="purchase_entry.aspx">Entry</a>
+                <a href="purchase_order.aspx">Order</a>
+                <a href="pur_inv.aspx">Invoice</a>
+                <a href="comment.aspx">Comments</a>
+                 <a href="outward.aspx">Records</a>
+                <a href="leave.aspx">Leave Application</a>
+                <a href="login.aspx" onclick="return confirm('Are you sure want to logout?')">Logout</a>
+            </asp:Panel>
+
+        </div>
+
+        <!-- ===== PAGE CONTENT ===== -->
+        <div class="content-area">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+        </div>
+
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="footer">
+        © 2026 ERP System
+    </div>
+
+</form>
+</body>
+</html>
